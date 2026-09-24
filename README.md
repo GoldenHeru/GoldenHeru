@@ -1,16 +1,39 @@
-## Hi there 👋
+# Kasmik GoldenHeru | AI Systems
 
-<!--
-**GoldenHeru/GoldenHeru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **Golden Solution Rules LLC**, building practical AI systems that turn complex workflows into structured, repeatable, verifiable execution.
 
-Here are some ideas to get you started:
+## What I Build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI Workflow Automation
+- Agentic Systems
+- Reusable AI Skills
+- Content Intelligence Systems
+- Quality-Control Workflows
+- AI Economics & Reliability Systems
+
+## Selected Work
+
+### GSR Content Intelligence Community System
+A versioned reusable capability and application for structured content-intelligence workflows.
+
+### AI-Assisted Video Production Workflow
+A production workflow developed from reference analysis through implementation, troubleshooting, quality control, synchronization, and final delivery.
+
+### GSR Virtual Film Studio
+An architecture for governed multi-agent media-production workflows.
+
+### AI Economics + Reliability Control System
+A modular system for modeling AI costs, reliability, incidents, resilience, TCO, ROI, and optimization.
+
+### Prompt Translation / Context Engineering
+A structured framework for converting raw input into execution-ready prompts with explicit context, controls, and output requirements.
+
+## Current Focus
+
+Building reusable AI systems, implementation workflows, and technical artifacts that can be applied to practical business, research, content, and automation problems.
+
+## Golden Solution Rules LLC
+
+**AI Workflow Automation • Agentic Systems • Content Intelligence • Reusable AI Skills**
+
+Website coming soon: `goldensolutionrules.com`
