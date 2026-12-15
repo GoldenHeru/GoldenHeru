@@ -29,11 +29,12 @@ A modular system for modeling AI costs, reliability, incidents, resilience, TCO,
 A structured framework for converting raw input into execution-ready prompts with explicit context, controls, and output requirements.
 
 ## Current Focus
-
-Building reusable AI systems, implementation workflows, and technical artifacts that can be applied to practical business, research, content, and automation problems.
+Building reusable AI systems, implementation workflows, and technical artifacts that can be applied across business, media, and operational environments.
 
 ## Golden Solution Rules LLC
 
 **AI Workflow Automation • Agentic Systems • Content Intelligence • Reusable AI Skills**
 
-Website coming soon: `goldensolutionrules.com`
+Atlanta, GA
+
+Website: [goldensolutionrules.com](https://goldensolutionrules.com)
